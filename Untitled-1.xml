@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.0//EN"
+ "http://www.wapforum.org/DTD/xhtml-mobile10.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <title>Classic Online Shop</title>
+  <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+  <style type="text/css">
+    body { background-color: #000000; color: #ffffff; font-family: Arial; }
+    h1 { color: #ffcc00; text-align: center; }
+    .product { border: 1px solid #ff0000; margin: 5px; padding: 5px; }
+    a { color: #00ff99; text-decoration: none; }
+    .actions { text-align: center; margin-top: 10px; }
+    .actions a { display: inline-block; margin: 3px; border: 1px solid #00ff99; padding: 3px 6px; }
+  </style>
+</head>
+<body>
+  <h1>Classic Online Shop</h1>
+
+  <h2>Hot-selling products</h2>
+  <div class="product">
+    <b>Almari Buku Pelbagai Fungsi</b><br/>
+    RM126.50 each<br/>
+    <a href="https://wa.me/60194387206">Order via WhatsApp</a>
+  </div>
+
+  <h2>Customizations &amp; Accessories</h2>
+  <div class="product">
+    <b>Custom Wire Length</b><br/>
+    <a href="#">Order Now</a>
+  </div>
+  <div class="product">
+    <b>ENERGIZER Max Powerseal Battery</b><br/>
+    <a href="#">Order Now</a>
+  </div>
+  <div class="product">
+    <b>Sunstar LED Bulb</b><br/>
+    <a href="#">Order Now</a>
+  </div>
+
+  <h2>Other merchants</h2>
+  <div class="product">
+    <b>Kotak Tisu Manik 'Berseri Indah'</b><br/>
+    RM60.00 each<br/>
+    <a href="https://chunlong069-bot.github.io/Database/classiconlineshopBeautifullyRadiant">Details</a>
+  </div>
+
+  <div class="actions">
+    <a href="tel:0194387206">📞 Call Now</a>
+    <a href="sms:0194387206">✉️ Send SMS</a>
+  </div>
+
+  <p style="text-align:center;">© 2025 Classic Online Shop</p>
+</body>
+</html>
